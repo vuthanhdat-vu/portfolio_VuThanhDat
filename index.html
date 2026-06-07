@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Kỹ thuật số - Vũ Thành Đạt | Digital Portfolio</title>
+  <meta name="description" content="Portfolio cá nhân thể hiện kỹ năng học thuật, dự án AI và nghiên cứu của sinh viên Kỹ thuật số. Bao gồm các bài tập thực hành về AI, viết Prompt và công cụ AI." />
+  <meta name="keywords" content="portfolio, kỹ thuật số, AI, sinh viên, digital portfolio, học thuật" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <span class="brand-icon">◈</span>
+        <span class="brand-text">Digital Portfolio</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-section="home">Trang chủ</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">Giới thiệu</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Dự án</a></li>
+        <li><a href="#summary" class="nav-link" data-section="summary">Tổng kết</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Liên hệ</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+      <div class="hero-particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge animate-fade-in">
+        <span class="badge-dot"></span>
+        <span>Portfolio Kỹ thuật số · 2025</span>
+      </div>
+      <h1 class="hero-title animate-slide-up">
+        <span class="title-line">Vũ Thành Đạt</span>
+        <span class="title-accent"><em>Digital Portfolio</em></span>
+      </h1>
+      <p class="hero-subtitle animate-slide-up delay-1">
+        Sinh viên ngành <strong>Công nghệ thông tin</strong> · Khám phá thế giới AI & Công nghệ số<br />
+        <span class="highlight-text">Bài tập dự án cá nhân – Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo</span>
+      </p>
+      <div class="hero-stats animate-slide-up delay-2">
+        <div class="stat-item">
+          <span class="stat-number">6</span>
+          <span class="stat-label">Bài tập</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">3</span>
+          <span class="stat-label">Trang</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">AI</span>
+          <span class="stat-label">Công cụ</span>
+        </div>
+      </div>
+      <div class="hero-actions animate-slide-up delay-3">
+        <a href="#projects" class="btn btn-primary" id="btn-view-projects">
+          <span>Xem Dự Án</span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <a href="#about" class="btn btn-ghost" id="btn-about">Về Tôi</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-float">
+        <div class="float-card card-1">
+          <span class="card-icon">🤖</span>
+          <span>AI Tools</span>
+        </div>
+        <div class="float-card card-2">
+          <span class="card-icon">✍️</span>
+          <span>Prompt Design</span>
+        </div>
+        <div class="float-card card-3">
+          <span class="card-icon">📊</span>
+          <span>Research</span>
+        </div>
+        <div class="float-card card-4">
+          <span class="card-icon">💡</span>
+          <span>Innovation</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator" id="scrollIndicator">
+      <div class="scroll-line"></div>
+      <span>Cuộn xuống</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">01 · Giới Thiệu</div>
+        <h2 class="section-title">Về Tôi &amp; Mục Tiêu</h2>
+        <p class="section-desc">Hành trình học tập, nghiên cứu và những cột mốc ấn tượng trong học thuật và công nghệ của Vũ Thành Đạt.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-photo-wrap">
+          <div class="photo-ring"></div>
+          <div class="photo-frame">
+            <img src="anhavt.jpg" alt="Ảnh cá nhân Vũ Thành Đạt" class="about-photo" id="profilePhoto" />
+          </div>
+          <div class="photo-badge">
+            <span>🎓</span>
+            <span>Sinh Viên CNTT</span>
+          </div>
+        </div>
+
+        <div class="about-info">
+          <div class="about-bio">
+            <h3 class="bio-name">Vũ Thành Đạt</h3>
+            <p class="bio-text">Tôi là sinh viên ngành <strong>Công nghệ thông tin</strong> với niềm đam mê sâu sắc dành cho lập trình, cấu trúc dữ liệu &amp; thuật toán và nghiên cứu ứng dụng Trí tuệ nhân tạo (AI). Sở hữu nền tảng vững vàng được chứng minh qua hàng loạt giải thưởng lập trình và học thuật cấp Tỉnh/Thành phố, tôi luôn nỗ lực không ngừng để làm chủ công nghệ mới, ứng dụng AI tối ưu hóa học tập và phát triển các sản phẩm số thực tiễn có giá trị.</p>
+          </div>
+
+          <div class="about-quote">
+            <blockquote>
+              "Học không phải để biết, mà để làm — và để trở thành."
+            </blockquote>
+          </div>
+
+          <div class="info-cards">
+            <div class="info-card">
+              <div class="info-icon">📌</div>
+              <div class="info-content">
+                <h4>Mục tiêu Portfolio</h4>
+                <p>Xây dựng không gian trực tuyến tổng hợp và trình bày kết quả học thuật, thể hiện năng lực sử dụng công cụ AI và kỹ năng lập trình một cách chuyên nghiệp. Portfolio này lưu giữ minh chứng cho chặng đường rèn luyện và là bệ phóng giới thiệu bản thân trong tương lai.</p>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">🛠️</div>
+              <div class="info-content">
+                <h4>Hệ Sinh Thái Công Nghệ</h4>
+                <p>HTML/CSS/JS · C/C++ · Python · Git · Prompt Engineering · ChatGPT / Claude / Gemini · Notion · Canva và các AI Tools hỗ trợ nghiên cứu.</p>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">🎯</div>
+              <div class="info-content">
+                <h4>Định Hướng Phát Triển</h4>
+                <p>Lĩnh hội chuyên sâu về Khoa học dữ liệu và Phát triển phần mềm tích hợp AI, không ngừng tham gia các dự án mã nguồn mở và giải quyết các bài toán công nghệ thực tiễn.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-row">
+            <span class="skill-chip">💻 C/C++</span>
+            <span class="skill-chip">🐍 Python</span>
+            <span class="skill-chip">🌐 Web Dev</span>
+            <span class="skill-chip">🧠 Algorithms</span>
+            <span class="skill-chip">🤖 Prompt Eng.</span>
+            <span class="skill-chip">📊 Research</span>
+            <span class="skill-chip">📝 Notion</span>
+            <span class="skill-chip">✨ Generative AI</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== ACHIEVEMENTS SUB-SECTION ===== -->
+      <div class="about-achievements reveal">
+        <div class="achievements-header">
+          <span class="ach-badge-tag">Milestones</span>
+          <h3 class="achievements-title">🏆 Thành Tích Nổi Bật</h3>
+          <p class="achievements-subtitle">Những cột mốc ghi nhận sự nỗ lực vượt trội trong học tập và lập trình cạnh tranh.</p>
+        </div>
+        <div class="achievements-grid">
+          
+          <!-- Achievement Card 1 -->
+          <div class="achievement-card first-prize" style="--ac-color: var(--gold); --ac-glow: rgba(234,179,8,0.25);">
+            <div class="ach-badge">2025</div>
+            <div class="ach-content">
+              <span class="ach-icon">🏆</span>
+              <div class="ach-details">
+                <h4>Giải Nhất Tin Học Trẻ Cấp Tỉnh</h4>
+                <p>Vinh danh ở ngôi vị cao nhất tại Hội thi Tin học trẻ cấp Tỉnh, chứng minh tư duy thuật toán xuất sắc và khả năng giải quyết các vấn đề lập trình phức tạp dưới áp lực thời gian.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Achievement Card 2 -->
+          <div class="achievement-card first-prize" style="--ac-color: var(--gold); --ac-glow: rgba(234,179,8,0.25);">
+            <div class="ach-badge">2025</div>
+            <div class="ach-content">
+              <span class="ach-icon">🥇</span>
+              <div class="ach-details">
+                <h4>Giải Nhất Tin Học Trẻ Cấp Thành Phố</h4>
+                <p>Đạt vị trí dẫn đầu toàn đoàn cấp Thành Phố trong kỳ thi Tin học trẻ năm 2025, thể hiện khả năng vượt trội trong các kỹ thuật xử lý thuật toán tối ưu.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Achievement Card 3 -->
+          <div class="achievement-card second-prize" style="--ac-color: var(--accent); --ac-glow: rgba(6,182,212,0.25);">
+            <div class="ach-badge">2024</div>
+            <div class="ach-content">
+              <span class="ach-icon">🥈</span>
+              <div class="ach-details">
+                <h4>Giải Nhì Học Sinh Giỏi Môn Tin Cấp Tỉnh</h4>
+                <p>Đạt Giải Nhì trong Kỳ thi chọn Học sinh giỏi Trung học Phổ thông cấp Tỉnh bộ môn Tin học, khẳng định năng lực học thuật chuyên sâu.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Achievement Card 4 -->
+          <div class="achievement-card second-prize" style="--ac-color: var(--accent); --ac-glow: rgba(6,182,212,0.25);">
+            <div class="ach-badge">2024</div>
+            <div class="ach-content">
+              <span class="ach-icon">🥈</span>
+              <div class="ach-details">
+                <h4>Giải Nhì Tin Học Trẻ Bảng D3 Cấp Tỉnh</h4>
+                <p>Giải thưởng dành cho Đề án / Phần mềm sáng tạo xuất sắc nhất bảng D3 cấp Tỉnh, thể hiện khả năng thiết kế hệ thống và hiện thực hóa ý tưởng phần mềm thực tế.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Achievement Card 5 -->
+          <div class="achievement-card merit-prize" style="--ac-color: var(--primary-light); --ac-glow: rgba(167,139,250,0.25);">
+            <div class="ach-badge">2024</div>
+            <div class="ach-content">
+              <span class="ach-icon">🏅</span>
+              <div class="ach-details">
+                <h4>Giải Khuyến Khích Bảng C Cấp Tỉnh</h4>
+                <p>Đạt thứ hạng cao tại Bảng C cấp Tỉnh, đấu trường lập trình giải quyết các bài toán cấu trúc dữ liệu và giải thuật nâng cao.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Achievement Card 6 -->
+          <div class="achievement-card merit-prize" style="--ac-color: var(--teal); --ac-glow: rgba(20,184,166,0.25);">
+            <div class="ach-badge">2024</div>
+            <div class="ach-content">
+              <span class="ach-icon">🎓</span>
+              <div class="ach-details">
+                <h4>Danh Hiệu Học Sinh Giỏi (2023 - 2024)</h4>
+                <p>Được công nhận danh hiệu Học sinh Giỏi với thành tích học tập học đường xuất sắc toàn diện, dẫn đầu về kỹ năng công nghệ.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Achievement Card 7 -->
+          <div class="achievement-card honor-prize" style="--ac-color: var(--accent-warm); --ac-glow: rgba(245,158,11,0.25);">
+            <div class="ach-badge">2022</div>
+            <div class="ach-content">
+              <span class="ach-icon">🎖️</span>
+              <div class="ach-details">
+                <h4>Thành Tích Xuất Sắc UBND Thị Xã Đông Triều</h4>
+                <p>Bằng khen vinh danh vì những cống hiến và thành tích xuất sắc đột phá trong học tập năm học 2021-2022 do Chủ tịch UBND thị xã Đông Triều trực tiếp khen tặng.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">02 · Dự Án</div>
+        <h2 class="section-title">Các Bài Tập Thực Hiện</h2>
+        <p class="section-desc">Bộ sưu tập đầy đủ 6 bài tập theo yêu cầu môn học, được thực hiện nghiêm túc và sáng tạo, mỗi bài đính kèm file PDF bài làm.</p>
+      </div>
+
+      <!-- Progress Overview -->
+      <div class="projects-overview reveal">
+        <div class="overview-stat">
+          <div class="ov-icon">📚</div>
+          <div class="ov-num">6/6</div>
+          <div class="ov-label">Bài hoàn thành</div>
+        </div>
+        <div class="overview-divider"></div>
+        <div class="overview-stat">
+          <div class="ov-icon">📎</div>
+          <div class="ov-num">6</div>
+          <div class="ov-label">File PDF đính kèm</div>
+        </div>
+        <div class="overview-divider"></div>
+        <div class="overview-stat">
+          <div class="ov-icon">⭐</div>
+          <div class="ov-num">100%</div>
+          <div class="ov-label">Hoàn thành</div>
+        </div>
+        <div class="overview-divider"></div>
+        <div class="overview-stat">
+          <div class="ov-icon">🏆</div>
+          <div class="ov-num">Xuất sắc</div>
+          <div class="ov-label">Mục tiêu</div>
+        </div>
+      </div>
+
+      <!-- === BÀI TẬP CARDS === -->
+      <div class="exercises-timeline">
+
+        <!-- ========== Bài 1 — Mục 1.4: Thao tác cơ bản với tệp tin và thư mục ========== -->
+        <div class="exercise-card reveal" id="bai1" style="--ex-color: #7c3aed; --ex-glow: rgba(124,58,237,0.25);">
+          <div class="ex-stripe" style="--ex-color: #7c3aed;"></div>
+          <div class="ex-body">
+            <div class="ex-header">
+              <div class="ex-meta">
+                <div class="ex-num-badge" style="background: rgba(124,58,237,0.15); color: #a78bfa; border-color: rgba(124,58,237,0.3);">Bài 1</div>
+                <div class="ex-section-tag">Bài 1 · Mục 1.4 — Máy tính và các thiết bị ngoại vi</div>
+              </div>
+              <div class="ex-status done">✓ Hoàn thành</div>
+            </div>
+
+            <h3 class="ex-title">Thao Tác Cơ Bản Với Tệp Tin Và Thư Mục</h3>
+            <p class="ex-desc">Trình bày cấu trúc thư mục tối ưu và quy tắc đặt tên tệp đã thiết lập, kèm ảnh chụp minh họa. Xây dựng hệ thống tổ chức bố cục tài liệu theo từng chủ đề rõ ràng, giúp dễ dàng tra cứu và điều hướng hợp lý.</p>
+
+            <div class="ex-main-layout">
+              <div class="ex-left">
+                <div class="ex-outcomes">
+                  <div class="ex-outcomes-title">📌 Kết quả học tập</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#7c3aed"></span>Xây dựng cấu trúc thư mục Portfolio hệ thống</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#7c3aed"></span>Thiết lập quy tắc đặt tên tệp chuyên nghiệp</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#7c3aed"></span>Phân loại 6 bài tập theo chủ đề khoa học</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#7c3aed"></span>Tạo điều hướng nhanh và dễ sử dụng</div>
+                </div>
+                <div class="ex-tags">
+                  <span class="ex-tag" style="--tc: rgba(124,58,237,0.2); --tbc: rgba(124,58,237,0.4); --tcolor: #a78bfa;">📁 Tổ chức</span>
+                  <span class="ex-tag" style="--tc: rgba(124,58,237,0.2); --tbc: rgba(124,58,237,0.4); --tcolor: #a78bfa;">🗂️ Cấu trúc</span>
+                  <span class="ex-tag" style="--tc: rgba(124,58,237,0.2); --tbc: rgba(124,58,237,0.4); --tcolor: #a78bfa;">🔗 UX Design</span>
+                </div>
+              </div>
+              <div class="ex-right">
+                <div class="ex-visual-block">
+                  <div class="visual-header">
+                    <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                    <span>portfolio / structure</span>
+                  </div>
+                  <div class="visual-content">
+                    <div class="tree-item level-0">📂 Portfolio/</div>
+                    <div class="tree-item level-1">📁 Bài tập 1 – Tệp tin/</div>
+                    <div class="tree-item level-2">📄 Bai1-baitap1.pdf</div>
+                    <div class="tree-item level-1">📁 Bài tập 2 – Đánh giá/</div>
+                    <div class="tree-item level-2">📊 Bai2-baitap2.pdf</div>
+                    <div class="tree-item level-1">📁 Bài tập 3 – Prompt/</div>
+                    <div class="tree-item level-2">📝 Bai3-baitap2.pdf</div>
+                    <div class="tree-item level-1">📁 Bài tập 4-6/</div>
+                    <div class="tree-item level-2">🤝 Bai4_baitap3.pdf</div>
+                    <div class="tree-item level-2">🎨 Bai5_baitap2.pdf</div>
+                    <div class="tree-item level-2">📖 Bai6_baitap4.pdf</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ex-footer">
+              <a href="Bai1-baitap1.pdf" class="ex-download-btn" download id="download-bai1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>Tải Bài Tập 1</span>
+                <span class="file-badge">PDF</span>
+              </a>
+              <div class="ex-file-info">
+                <span>📄 Bai1-baitap1.pdf · ~4.0 MB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========== Bài 2 — Mục 2.4: Tìm kiếm và đánh giá thông tin học thuật ========== -->
+        <div class="exercise-card reveal" id="bai2" style="--ex-color: #06b6d4; --ex-glow: rgba(6,182,212,0.25);">
+          <div class="ex-stripe" style="--ex-color: #06b6d4;"></div>
+          <div class="ex-body">
+            <div class="ex-header">
+              <div class="ex-meta">
+                <div class="ex-num-badge" style="background: rgba(6,182,212,0.15); color: #67e8f9; border-color: rgba(6,182,212,0.3);">Bài 2</div>
+                <div class="ex-section-tag">Bài 2 · Mục 2.4 — Khai thác dữ liệu và thông tin</div>
+              </div>
+              <div class="ex-status done">✓ Hoàn thành</div>
+            </div>
+
+            <h3 class="ex-title">Tìm Kiếm Và Đánh Giá Thông Tin Học Thuật</h3>
+            <p class="ex-desc">Trình bày kết quả tìm kiếm học thuật bằng các toán tử nâng cao và bảng đánh giá nguồn tin đã thực hiện. So sánh hiệu quả của nhiều công cụ AI trong việc hỗ trợ tra cứu và xác thực tính đáng tin cậy của thông tin.</p>
+
+            <div class="ex-main-layout">
+              <div class="ex-left">
+                <div class="ex-outcomes">
+                  <div class="ex-outcomes-title">📌 Kết quả học tập</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#06b6d4"></span>Tìm kiếm học thuật bằng toán tử nâng cao</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#06b6d4"></span>Đánh giá độ tin cậy của nguồn tin số</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#06b6d4"></span>So sánh hiệu quả ChatGPT, Gemini, Claude</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#06b6d4"></span>Xây dựng kỹ năng fact-checking học thuật</div>
+                </div>
+                <div class="ex-tags">
+                  <span class="ex-tag" style="--tc: rgba(6,182,212,0.2); --tbc: rgba(6,182,212,0.4); --tcolor: #67e8f9;">🔍 AI Literacy</span>
+                  <span class="ex-tag" style="--tc: rgba(6,182,212,0.2); --tbc: rgba(6,182,212,0.4); --tcolor: #67e8f9;">⚖️ Research</span>
+                  <span class="ex-tag" style="--tc: rgba(6,182,212,0.2); --tbc: rgba(6,182,212,0.4); --tcolor: #67e8f9;">✅ Fact-Check</span>
+                </div>
+              </div>
+              <div class="ex-right">
+                <div class="ex-visual-block" style="background: #0d0d1a;">
+                  <div class="visual-header">
+                    <span class="status-dot green-dot"></span>
+                    <span>Đánh giá công cụ AI</span>
+                  </div>
+                  <div class="eval-rows">
+                    <div class="eval-row"><span class="eval-label">ChatGPT</span><div class="eval-bar"><div class="eval-fill" style="width:88%; background: linear-gradient(90deg,#06b6d4,#7c3aed)"></div></div><span class="eval-score">88%</span></div>
+                    <div class="eval-row"><span class="eval-label">Gemini</span><div class="eval-bar"><div class="eval-fill" style="width:92%; background: linear-gradient(90deg,#06b6d4,#7c3aed)"></div></div><span class="eval-score">92%</span></div>
+                    <div class="eval-row"><span class="eval-label">Claude</span><div class="eval-bar"><div class="eval-fill" style="width:95%; background: linear-gradient(90deg,#06b6d4,#7c3aed)"></div></div><span class="eval-score">95%</span></div>
+                    <div class="eval-row"><span class="eval-label">Bing AI</span><div class="eval-bar"><div class="eval-fill" style="width:79%; background: linear-gradient(90deg,#06b6d4,#7c3aed)"></div></div><span class="eval-score">79%</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ex-footer">
+              <a href="Bai2-baitap2.pdf" class="ex-download-btn" style="--btn-grad: linear-gradient(135deg, #06b6d4, #0891b2); --btn-glow: rgba(6,182,212,0.4);" download id="download-bai2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>Tải Bài Tập 2</span>
+                <span class="file-badge">PDF</span>
+              </a>
+              <div class="ex-file-info">
+                <span>📄 Bai2-baitap2.pdf · ~133 KB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========== Bài 3 — Mục 3.4: Viết Prompt hiệu quả cho các tác vụ học tập ========== -->
+        <div class="exercise-card reveal" id="bai3" style="--ex-color: #8b5cf6; --ex-glow: rgba(139,92,246,0.25);">
+          <div class="ex-stripe" style="--ex-color: #8b5cf6;"></div>
+          <div class="ex-body">
+            <div class="ex-header">
+              <div class="ex-meta">
+                <div class="ex-num-badge" style="background: rgba(139,92,246,0.15); color: #c4b5fd; border-color: rgba(139,92,246,0.3);">Bài 3</div>
+                <div class="ex-section-tag">Bài 2 · Mục 3.4 — Tổng quan về trí tuệ nhân tạo</div>
+              </div>
+              <div class="ex-status done">✓ Hoàn thành</div>
+            </div>
+
+            <h3 class="ex-title">Viết Prompt Hiệu Quả Cho Các Tác Vụ Học Tập</h3>
+            <p class="ex-desc">Trình bày sự so sánh giữa Prompt ban đầu và Prompt cải tiến cùng kết quả đầu ra từ AI, phân tích tính hiệu quả và áp dụng kỹ thuật Prompt Engineering trong bối cảnh học tập cụ thể.</p>
+
+            <div class="ex-main-layout">
+              <div class="ex-left">
+                <div class="ex-outcomes">
+                  <div class="ex-outcomes-title">📌 Kết quả học tập</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#8b5cf6"></span>Nắm vững kỹ thuật Prompt Engineering</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#8b5cf6"></span>So sánh Prompt thô vs Prompt tối ưu</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#8b5cf6"></span>Ứng dụng AI trong giải quyết bài tập học thuật</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#8b5cf6"></span>Hiểu cách thiết kế Prompt hiệu quả theo ngữ cảnh</div>
+                </div>
+                <div class="ex-tags">
+                  <span class="ex-tag" style="--tc: rgba(139,92,246,0.2); --tbc: rgba(139,92,246,0.4); --tcolor: #c4b5fd;">✍️ Prompt Eng.</span>
+                  <span class="ex-tag" style="--tc: rgba(139,92,246,0.2); --tbc: rgba(139,92,246,0.4); --tcolor: #c4b5fd;">🤖 AI Writing</span>
+                  <span class="ex-tag" style="--tc: rgba(139,92,246,0.2); --tbc: rgba(139,92,246,0.4); --tcolor: #c4b5fd;">🎯 Learning</span>
+                </div>
+              </div>
+              <div class="ex-right">
+                <div class="ex-prompt-compare">
+                  <div class="prompt-compare-block">
+                    <div class="prompt-label before">❌ Prompt Thô</div>
+                    <div class="prompt-text">"Viết bài về AI"</div>
+                  </div>
+                  <div class="prompt-compare-arrow">↓</div>
+                  <div class="prompt-compare-block">
+                    <div class="prompt-label after">✅ Prompt Tối Ưu</div>
+                    <div class="prompt-text">"Với vai trò sinh viên CNTT năm 3, hãy phân tích 5 ứng dụng thực tiễn của AI trong giáo dục đại học, mỗi ứng dụng kèm ví dụ cụ thể và đánh giá ưu/nhược điểm..."</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ex-footer">
+              <a href="Bai3-baitap2.pdf" class="ex-download-btn" style="--btn-grad: linear-gradient(135deg, #8b5cf6, #6d28d9); --btn-glow: rgba(139,92,246,0.4);" download id="download-bai3">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>Tải Bài Tập 3</span>
+                <span class="file-badge">PDF</span>
+              </a>
+              <div class="ex-file-info">
+                <span>📄 Bai3-baitap2.pdf · ~2.3 MB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========== Bài 4 — Mục 4.4: Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm ========== -->
+        <div class="exercise-card reveal" id="bai4" style="--ex-color: #3b82f6; --ex-glow: rgba(59,130,246,0.25);">
+          <div class="ex-stripe" style="--ex-color: #3b82f6;"></div>
+          <div class="ex-body">
+            <div class="ex-header">
+              <div class="ex-meta">
+                <div class="ex-num-badge" style="background: rgba(59,130,246,0.15); color: #93c5fd; border-color: rgba(59,130,246,0.3);">Bài 4</div>
+                <div class="ex-section-tag">Bài 3 · Mục 4.4 — Giao tiếp và hợp tác trong môi trường số</div>
+              </div>
+              <div class="ex-status done">✓ Hoàn thành</div>
+            </div>
+
+            <h3 class="ex-title">Sử Dụng Công Cụ Hợp Tác Trực Tuyến Cho Dự Án Nhóm</h3>
+            <p class="ex-desc">Trình bày minh chứng về việc sử dụng công cụ quản lý dự án nhóm và cách thức phối hợp trực tuyến. Bao gồm quản lý dự án, phân công nhiệm vụ và đồng bộ hóa nội dung thời gian thực.</p>
+
+            <div class="ex-main-layout">
+              <div class="ex-left">
+                <div class="ex-outcomes">
+                  <div class="ex-outcomes-title">📌 Kết quả học tập</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#3b82f6"></span>Ứng dụng công cụ cộng tác trực tuyến hiệu quả</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#3b82f6"></span>Sử dụng công cụ quản lý dự án nhóm</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#3b82f6"></span>Phân công nhiệm vụ và theo dõi tiến độ</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#3b82f6"></span>Đồng bộ hóa nội dung thời gian thực</div>
+                </div>
+                <div class="ex-tags">
+                  <span class="ex-tag" style="--tc: rgba(59,130,246,0.2); --tbc: rgba(59,130,246,0.4); --tcolor: #93c5fd;">👥 Collaboration</span>
+                  <span class="ex-tag" style="--tc: rgba(59,130,246,0.2); --tbc: rgba(59,130,246,0.4); --tcolor: #93c5fd;">📋 Management</span>
+                  <span class="ex-tag" style="--tc: rgba(59,130,246,0.2); --tbc: rgba(59,130,246,0.4); --tcolor: #93c5fd;">⚡ Teamwork</span>
+                </div>
+              </div>
+              <div class="ex-right">
+                <div class="ex-collab-grid">
+                  <div class="collab-card-mini" style="--cc: rgba(59,130,246,0.15);">
+                    <span>👥</span><span>Nhóm làm việc</span>
+                  </div>
+                  <div class="collab-card-mini" style="--cc: rgba(59,130,246,0.15);">
+                    <span>🤖</span><span>AI hỗ trợ</span>
+                  </div>
+                  <div class="collab-card-mini" style="--cc: rgba(59,130,246,0.15);">
+                    <span>📱</span><span>Trực tuyến</span>
+                  </div>
+                  <div class="collab-card-mini" style="--cc: rgba(59,130,246,0.15);">
+                    <span>📋</span><span>Quản lý task</span>
+                  </div>
+                  <div class="collab-card-mini" style="--cc: rgba(59,130,246,0.15);">
+                    <span>🔄</span><span>Đồng bộ</span>
+                  </div>
+                  <div class="collab-card-mini" style="--cc: rgba(59,130,246,0.15);">
+                    <span>⚡</span><span>Hiệu quả</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ex-footer">
+              <a href="Bai4_baitap3.pdf" class="ex-download-btn" style="--btn-grad: linear-gradient(135deg, #3b82f6, #1d4ed8); --btn-glow: rgba(59,130,246,0.4);" download id="download-bai4">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>Tải Bài Tập 4</span>
+                <span class="file-badge">PDF</span>
+              </a>
+              <div class="ex-file-info">
+                <span>📄 Bai4_baitap3.pdf · ~289 KB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========== Bài 5 — Mục 5.4: Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung ========== -->
+        <div class="exercise-card exercise-featured reveal" id="bai5" style="--ex-color: #eab308; --ex-glow: rgba(234,179,8,0.3);">
+          <div class="ex-stripe" style="--ex-color: #eab308;"></div>
+          <div class="ex-featured-badge">⭐ Bài Nổi Bật</div>
+          <div class="ex-body">
+            <div class="ex-header">
+              <div class="ex-meta">
+                <div class="ex-num-badge" style="background: rgba(234,179,8,0.15); color: #fde047; border-color: rgba(234,179,8,0.3);">Bài 5</div>
+                <div class="ex-section-tag">Bài 2 · Mục 5.4 — Sáng tạo nội dung số</div>
+              </div>
+              <div class="ex-status done">✓ Hoàn thành</div>
+            </div>
+
+            <h3 class="ex-title">Sử Dụng AI Tạo Sinh Để Hỗ Trợ Sáng Tạo Nội Dung</h3>
+            <p class="ex-desc">Trưng bày sản phẩm nội dung số hoàn chỉnh — hình ảnh, video hoặc bài viết — được tạo hoặc hỗ trợ bởi AI. Thể hiện khả năng sáng tạo kỹ thuật số đa phương tiện với công cụ AI hiện đại.</p>
+
+            <div class="ex-main-layout">
+              <div class="ex-left">
+                <div class="ex-outcomes">
+                  <div class="ex-outcomes-title">📌 Kết quả học tập</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#eab308"></span>Tạo nội dung hình ảnh với AI (Midjourney, DALL-E)</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#eab308"></span>Sáng tác âm nhạc với AI (Suno, Udio)</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#eab308"></span>Tạo video với công cụ AI (Runway, Pika)</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#eab308"></span>Viết nội dung sáng tạo với LLM</div>
+                </div>
+                <div class="ex-tags">
+                  <span class="ex-tag" style="--tc: rgba(234,179,8,0.2); --tbc: rgba(234,179,8,0.4); --tcolor: #fde047;">🎨 Generative AI</span>
+                  <span class="ex-tag" style="--tc: rgba(234,179,8,0.2); --tbc: rgba(234,179,8,0.4); --tcolor: #fde047;">🎬 Creative</span>
+                  <span class="ex-tag" style="--tc: rgba(234,179,8,0.2); --tbc: rgba(234,179,8,0.4); --tcolor: #fde047;">🎵 Multimedia</span>
+                </div>
+              </div>
+              <div class="ex-right">
+                <div class="ex-content-types">
+                  <div class="ct-mini" style="--ctc: rgba(234,179,8,0.15); --ctbc: rgba(234,179,8,0.3);">
+                    <div class="ct-mini-icon">🖼️</div>
+                    <div class="ct-mini-label">Hình ảnh AI</div>
+                  </div>
+                  <div class="ct-mini" style="--ctc: rgba(234,179,8,0.15); --ctbc: rgba(234,179,8,0.3);">
+                    <div class="ct-mini-icon">🎵</div>
+                    <div class="ct-mini-label">Âm nhạc AI</div>
+                  </div>
+                  <div class="ct-mini" style="--ctc: rgba(234,179,8,0.15); --ctbc: rgba(234,179,8,0.3);">
+                    <div class="ct-mini-icon">🎬</div>
+                    <div class="ct-mini-label">Video AI</div>
+                  </div>
+                  <div class="ct-mini" style="--ctc: rgba(234,179,8,0.15); --ctbc: rgba(234,179,8,0.3);">
+                    <div class="ct-mini-icon">✍️</div>
+                    <div class="ct-mini-label">Viết AI</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ex-footer">
+              <a href="Bai5_baitap2.pdf" class="ex-download-btn" style="--btn-grad: linear-gradient(135deg, #eab308, #ca8a04); --btn-glow: rgba(234,179,8,0.4);" download id="download-bai5">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>Tải Bài Tập 5</span>
+                <span class="file-badge">PDF</span>
+              </a>
+              <div class="ex-file-info">
+                <span>📄 Bai5_baitap2.pdf · ~1.4 MB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========== Bài 6 — Mục 6.4: Sử dụng AI có trách nhiệm trong học tập và nghiên cứu ========== -->
+        <div class="exercise-card reveal" id="bai6" style="--ex-color: #14b8a6; --ex-glow: rgba(20,184,166,0.25);">
+          <div class="ex-stripe" style="--ex-color: #14b8a6;"></div>
+          <div class="ex-body">
+            <div class="ex-header">
+              <div class="ex-meta">
+                <div class="ex-num-badge" style="background: rgba(20,184,166,0.15); color: #5eead4; border-color: rgba(20,184,166,0.3);">Bài 6</div>
+                <div class="ex-section-tag">Bài 4 · Mục 6.4 — An toàn và liêm chính học thuật</div>
+              </div>
+              <div class="ex-status done">✓ Hoàn thành</div>
+            </div>
+
+            <h3 class="ex-title">Sử Dụng AI Có Trách Nhiệm Trong Học Tập Và Nghiên Cứu</h3>
+            <p class="ex-desc">Trình bày bộ nguyên tắc cá nhân về sử dụng AI có trách nhiệm dựa trên các nghiên cứu đã thực hiện. Bao gồm các vấn đề về bản quyền, đạo đức và minh bạch trong việc sử dụng công cụ AI trong nghiên cứu học thuật.</p>
+
+            <div class="ex-main-layout">
+              <div class="ex-left">
+                <div class="ex-outcomes">
+                  <div class="ex-outcomes-title">📌 Kết quả học tập</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#14b8a6"></span>Xây dựng bộ nguyên tắc đạo đức AI cá nhân</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#14b8a6"></span>Hiểu rõ vấn đề bản quyền trong nội dung AI</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#14b8a6"></span>Áp dụng tư duy phê phán khi dùng AI</div>
+                  <div class="outcome-item"><span class="outcome-dot" style="background:#14b8a6"></span>Đảm bảo tính minh bạch trong nghiên cứu số</div>
+                </div>
+                <div class="ex-tags">
+                  <span class="ex-tag" style="--tc: rgba(20,184,166,0.2); --tbc: rgba(20,184,166,0.4); --tcolor: #5eead4;">⚖️ AI Ethics</span>
+                  <span class="ex-tag" style="--tc: rgba(20,184,166,0.2); --tbc: rgba(20,184,166,0.4); --tcolor: #5eead4;">🔒 Privacy</span>
+                  <span class="ex-tag" style="--tc: rgba(20,184,166,0.2); --tbc: rgba(20,184,166,0.4); --tcolor: #5eead4;">📜 Copyright</span>
+                </div>
+              </div>
+              <div class="ex-right">
+                <div class="ex-ethics-grid">
+                  <div class="ethics-mini" style="--ec: rgba(20,184,166,0.12); --ebc: rgba(20,184,166,0.3);">
+                    <span>🔒</span><span>Bảo mật dữ liệu</span>
+                  </div>
+                  <div class="ethics-mini" style="--ec: rgba(20,184,166,0.12); --ebc: rgba(20,184,166,0.3);">
+                    <span>⚖️</span><span>Đạo đức AI</span>
+                  </div>
+                  <div class="ethics-mini" style="--ec: rgba(20,184,166,0.12); --ebc: rgba(20,184,166,0.3);">
+                    <span>📜</span><span>Bản quyền</span>
+                  </div>
+                  <div class="ethics-mini" style="--ec: rgba(20,184,166,0.12); --ebc: rgba(20,184,166,0.3);">
+                    <span>🌐</span><span>Minh bạch</span>
+                  </div>
+                  <div class="ethics-mini" style="--ec: rgba(20,184,166,0.12); --ebc: rgba(20,184,166,0.3);">
+                    <span>🧠</span><span>Tư duy phê phán</span>
+                  </div>
+                  <div class="ethics-mini" style="--ec: rgba(20,184,166,0.12); --ebc: rgba(20,184,166,0.3);">
+                    <span>✅</span><span>Trách nhiệm</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ex-footer">
+              <a href="Bai6_baitap4.pdf" class="ex-download-btn" style="--btn-grad: linear-gradient(135deg, #14b8a6, #0d9488); --btn-glow: rgba(20,184,166,0.4);" download id="download-bai6">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>Tải Bài Tập 6</span>
+                <span class="file-badge">PDF</span>
+              </a>
+              <div class="ex-file-info">
+                <span>📄 Bai6_baitap4.pdf · ~183 KB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end exercises-timeline -->
+    </div>
+  </section>
+
+  <!-- ===== SUMMARY SECTION ===== -->
+  <section class="summary section" id="summary">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">03 · Tổng Kết</div>
+        <h2 class="section-title">Tổng Kết &amp; Phản Ánh</h2>
+        <p class="section-desc">Nhìn lại hành trình học tập, những điều đã đạt được và kế hoạch phát triển trong tương lai.</p>
+      </div>
+
+      <div class="summary-layout">
+        <div class="summary-main">
+          <div class="reflection-card">
+            <div class="reflection-icon">💡</div>
+            <h3>Những Gì Tôi Đã Học</h3>
+            <p>Qua quá trình thực hiện 6 bài tập của Portfolio, tôi đã phát triển được kỹ năng sử dụng công cụ AI một cách có trách nhiệm, nâng cao khả năng viết Prompt hiệu quả, hiểu sâu hơn về tầm quan trọng của đạo đức trong nghiên cứu số, và thành thạo hơn trong việc sử dụng các công cụ cộng tác trực tuyến.</p>
+            <div class="learned-list">
+              <div class="learned-item">
+                <span class="check">✓</span>
+                <span>Kỹ năng tổ chức tệp tin và thư mục chuyên nghiệp</span>
+              </div>
+              <div class="learned-item">
+                <span class="check">✓</span>
+                <span>Đánh giá và kiểm tra thông tin học thuật</span>
+              </div>
+              <div class="learned-item">
+                <span class="check">✓</span>
+                <span>Kỹ thuật Prompt Engineering nâng cao</span>
+              </div>
+              <div class="learned-item">
+                <span class="check">✓</span>
+                <span>Cộng tác nhóm hiệu quả với công cụ trực tuyến</span>
+              </div>
+              <div class="learned-item">
+                <span class="check">✓</span>
+                <span>Sử dụng AI tạo sinh cho nội dung sáng tạo</span>
+              </div>
+              <div class="learned-item">
+                <span class="check">✓</span>
+                <span>Nguyên tắc đạo đức AI trong nghiên cứu</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="challenges-card">
+            <div class="reflection-icon">🚀</div>
+            <h3>Thách Thức &amp; Giải Pháp</h3>
+            <div class="challenge-items">
+              <div class="challenge-item">
+                <div class="challenge-q">Thách thức</div>
+                <p>Đánh giá độ tin cậy của thông tin từ AI trong nghiên cứu học thuật, đảm bảo tính chính xác và minh bạch khi sử dụng nội dung được hỗ trợ bởi AI.</p>
+                <div class="challenge-a">Giải pháp</div>
+                <p>Sử dụng phương pháp kiểm chứng chéo từ nhiều nguồn đáng tin cậy, áp dụng tư duy phản biện và luôn trích dẫn nguồn gốc khi sử dụng nội dung AI.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="experience-card">
+            <div class="reflection-icon">❤️</div>
+            <h3>Trải Nghiệm &amp; Cảm Nhận Cá Nhân</h3>
+            <p>Hành trình xây dựng portfolio kỹ thuật số này là một trải nghiệm học tập thực tế vô cùng ý nghĩa đối với tôi. Việc tự tay thiết kế giao diện Dark Theme hiện đại kết hợp hiệu ứng Glassmorphism và các hiệu ứng tương tác 3D chuyển động mượt mà đã giúp tôi củng cố và nâng cao đáng kể kỹ năng lập trình giao diện, tư duy thiết kế lấy người dùng làm trung tâm.</p>
+            <p>Bên cạnh đó, việc phối hợp cùng các công cụ AI (ChatGPT, Claude, Gemini) để nghiên cứu và tối ưu hóa sản phẩm đã mở ra cho tôi góc nhìn mới về mô hình cộng tác giữa con người và trí tuệ nhân tạo. Tôi cảm thấy tự tin hơn rất nhiều khi biết cách điều khiển AI thông qua Prompt Engineering một cách có trách nhiệm và hiệu quả, sẵn sàng cho những thử thách công nghệ lớn hơn trong tương lai.</p>
+          </div>
+        </div>
+
+        <div class="summary-sidebar">
+          <div class="grade-card">
+            <h4>Tiêu Chí Đánh Giá</h4>
+            <div class="grade-items">
+              <div class="grade-item excellent">
+                <div class="grade-range">8.1–10 điểm</div>
+                <div class="grade-label">Xuất sắc</div>
+                <div class="grade-desc">Portfolio chuyên nghiệp, 5-6 bài tập</div>
+              </div>
+              <div class="grade-item good">
+                <div class="grade-range">6.1–8 điểm</div>
+                <div class="grade-label">Tốt</div>
+                <div class="grade-desc">Portfolio đầy đủ, 5-6 bài chất lượng</div>
+              </div>
+              <div class="grade-item average">
+                <div class="grade-range">4.1–6 điểm</div>
+                <div class="grade-label">Trung bình</div>
+                <div class="grade-desc">Portfolio cơ bản, còn thiếu sót</div>
+              </div>
+              <div class="grade-item poor">
+                <div class="grade-range">Dưới 4</div>
+                <div class="grade-label">Yếu</div>
+                <div class="grade-desc">Chưa hoàn thiện Portfolio</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="self-eval-card">
+            <h4>Tự Đánh Giá</h4>
+            <div class="self-eval-score">
+              <div class="score-circle">
+                <svg viewBox="0 0 100 100" class="circle-svg">
+                  <circle cx="50" cy="50" r="45" class="circle-bg"/>
+                  <circle cx="50" cy="50" r="45" class="circle-fill" id="scoreCircle"/>
+                </svg>
+                <div class="score-text">
+                  <span class="score-num">9.0</span>
+                  <span class="score-max">/10</span>
+                </div>
+              </div>
+              <p>Tôi tự đánh giá hoàn thành xuất sắc với đầy đủ 6 bài tập, Portfolio được trình bày chuyên nghiệp và đẹp mắt, đính kèm đầy đủ file PDF bài làm.</p>
+            </div>
+          </div>
+
+          <div class="submit-card">
+            <h4>📋 Thông Tin Nộp Bài</h4>
+            <ul class="submit-list">
+              <li>
+                <span class="submit-icon">🔗</span>
+                <span>Nộp đường link Portfolio website</span>
+              </li>
+              <li>
+                <span class="submit-icon">📄</span>
+                <span>Lưu file bài tập dưới dạng PDF</span>
+              </li>
+              <li>
+                <span class="submit-icon">📅</span>
+                <span>Đúng deadline quy định</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT / FOOTER ===== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="section-tag">04 · Liên Hệ</div>
+        <h2 class="contact-title">Kết Nối Với Tôi</h2>
+        <p class="contact-subtitle">Cảm ơn bạn đã ghé thăm Portfolio của tôi. Hãy liên hệ nếu bạn muốn trao đổi hoặc hợp tác!</p>
+        <div class="contact-cards">
+          <a href="mailto:vud6938@gmail.com" class="contact-card" id="email-contact">
+            <div class="contact-card-icon">📧</div>
+            <div class="contact-card-label">Email</div>
+            <div class="contact-card-value">vud6938@gmail.com</div>
+          </a>
+          <a href="#" class="contact-card" id="school-contact">
+            <div class="contact-card-icon">🎓</div>
+            <div class="contact-card-label">Trường</div>
+            <div class="contact-card-value">Đại Học Công Nghệ-ĐHQGHN</div>
+          </a>
+          <a href="#" class="contact-card" id="class-contact">
+            <div class="contact-card-icon">📚</div>
+            <div class="contact-card-label">Lớp / Khoá</div>
+            <div class="contact-card-value">K70I-IT4</div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-icon">◈</span>
+        <span>Digital Portfolio · Vũ Thành Đạt · 2025</span>
+      </div>
+      <div class="footer-note">Được tạo với ❤️ và sự hỗ trợ của AI · Bài tập dự án cá nhân</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
